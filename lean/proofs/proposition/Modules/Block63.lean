@@ -1,44 +1,17 @@
 import Block62
-import Strip63S0R1
-import Strip63S0R2
-import Strip63S0R3
-import Strip63S1R1
-import Strip63S1R2
-import Strip63S1R3
-import Strip63S2R1
-import Strip63S2R2
-import Strip63S2R3
-import Strip63S3R1
-import Strip63S3R2
-import Strip63S3R3
+import R466616320
+import R473001472
+import R479386624
+import R485771776
+import R492156928
+import R498542080
+import R504927232
+import R511312384
+import R517697536
+import R524082688
+import R530467840
+import R536852992
+import R543238144
 namespace Micic
-theorem win466616320 : region 466616320 490616320 := by
-  intro k p q h s
-  refine ⟨(466616320,17408),by decide +kernel,by decide,by change 466616320 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover63S0r1 k p q r
-  · exact cover63S0r2 k p q r
-  · exact cover63S0r3 k p q r s
-theorem win490616320 : region 490616320 514616320 := by
-  intro k p q h s
-  refine ⟨(466616320,17408),by decide +kernel,by decide,by change 466616320 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover63S1r1 k p q r
-  · exact cover63S1r2 k p q r
-  · exact cover63S1r3 k p q r s
-theorem win514616320 : region 514616320 538616320 := by
-  intro k p q h s
-  refine ⟨(466616320,17408),by decide +kernel,by decide,by change 466616320 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover63S2r1 k p q r
-  · exact cover63S2r2 k p q r
-  · exact cover63S2r3 k p q r s
-theorem win538616320 : region 538616320 545259520 := by
-  intro k p q h s
-  refine ⟨(466616320,17408),by decide +kernel,by decide,by change 466616320 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover63S3r1 k p q r
-  · exact cover63S3r2 k p q r
-  · exact cover63S3r3 k p q r s
-theorem block63 : region 445 545259520 := (concat (concat (concat (concat block62 win466616320) win490616320) win514616320) win538616320)
+theorem block63 : region 445 545259520 := (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat block62 Center.win466616320) Center.win473001472) Center.win479386624) Center.win485771776) Center.win492156928) Center.win498542080) Center.win504927232) Center.win511312384) Center.win517697536) Center.win524082688) Center.win530467840) Center.win536852992) Center.win543238144)
 end Micic

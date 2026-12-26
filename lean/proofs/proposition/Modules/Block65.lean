@@ -1,154 +1,52 @@
 import Block64
-import Strip65S0R1
-import Strip65S0R2
-import Strip65S0R3
-import Strip65S1R1
-import Strip65S1R2
-import Strip65S1R3
-import Strip65S2R1
-import Strip65S2R2
-import Strip65S2R3
-import Strip65S3R1
-import Strip65S3R2
-import Strip65S3R3
-import Strip65S4R1
-import Strip65S4R2
-import Strip65S4R3
-import Strip65S5R1
-import Strip65S5R2
-import Strip65S5R3
-import Strip65S6R1
-import Strip65S6R2
-import Strip65S6R3
-import Strip65S7R1
-import Strip65S7R2
-import Strip65S7R3
-import Strip65S8R1
-import Strip65S8R2
-import Strip65S8R3
-import Strip65S9R1
-import Strip65S9R2
-import Strip65S9R3
-import Strip65S10R1
-import Strip65S10R2
-import Strip65S10R3
-import Strip65S11R1
-import Strip65S11R2
-import Strip65S11R3
-import Strip65S12R1
-import Strip65S12R2
-import Strip65S12R3
-import Strip65S13R1
-import Strip65S13R2
-import Strip65S13R3
-import Strip65S14R1
-import Strip65S14R2
-import Strip65S14R3
+import R620756992
+import R628121600
+import R635486208
+import R642850816
+import R650215424
+import R657580032
+import R664944640
+import R672309248
+import R679673856
+import R687038464
+import R694403072
+import R701767680
+import R709132288
+import R716496896
+import R723861504
+import R731226112
+import R738590720
+import R745955328
+import R753319936
+import R760684544
+import R768049152
+import R775413760
+import R782778368
+import R790142976
+import R797507584
+import R804872192
+import R812236800
+import R819601408
+import R826966016
+import R834330624
+import R841695232
+import R849059840
+import R856424448
+import R863789056
+import R871153664
+import R878518272
+import R885882880
+import R893247488
+import R900612096
+import R907976704
+import R915341312
+import R922705920
+import R930070528
+import R937435136
+import R944799744
+import R952164352
+import R959528960
+import R966893568
 namespace Micic
-theorem win620756992 : region 620756992 644756992 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S0r1 k p q r
-  · exact cover65S0r2 k p q r
-  · exact cover65S0r3 k p q r s
-theorem win644756992 : region 644756992 668756992 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S1r1 k p q r
-  · exact cover65S1r2 k p q r
-  · exact cover65S1r3 k p q r s
-theorem win668756992 : region 668756992 692756992 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S2r1 k p q r
-  · exact cover65S2r2 k p q r
-  · exact cover65S2r3 k p q r s
-theorem win692756992 : region 692756992 716756992 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S3r1 k p q r
-  · exact cover65S3r2 k p q r
-  · exact cover65S3r3 k p q r s
-theorem win716756992 : region 716756992 740756992 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S4r1 k p q r
-  · exact cover65S4r2 k p q r
-  · exact cover65S4r3 k p q r s
-theorem win740756992 : region 740756992 764756992 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S5r1 k p q r
-  · exact cover65S5r2 k p q r
-  · exact cover65S5r3 k p q r s
-theorem win764756992 : region 764756992 788756992 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S6r1 k p q r
-  · exact cover65S6r2 k p q r
-  · exact cover65S6r3 k p q r s
-theorem win788756992 : region 788756992 812756992 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S7r1 k p q r
-  · exact cover65S7r2 k p q r
-  · exact cover65S7r3 k p q r s
-theorem win812756992 : region 812756992 836756992 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S8r1 k p q r
-  · exact cover65S8r2 k p q r
-  · exact cover65S8r3 k p q r s
-theorem win836756992 : region 836756992 860756992 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S9r1 k p q r
-  · exact cover65S9r2 k p q r
-  · exact cover65S9r3 k p q r s
-theorem win860756992 : region 860756992 884756992 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S10r1 k p q r
-  · exact cover65S10r2 k p q r
-  · exact cover65S10r3 k p q r s
-theorem win884756992 : region 884756992 908756992 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S11r1 k p q r
-  · exact cover65S11r2 k p q r
-  · exact cover65S11r3 k p q r s
-theorem win908756992 : region 908756992 932756992 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S12r1 k p q r
-  · exact cover65S12r2 k p q r
-  · exact cover65S12r3 k p q r s
-theorem win932756992 : region 932756992 956756992 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S13r1 k p q r
-  · exact cover65S13r2 k p q r
-  · exact cover65S13r3 k p q r s
-theorem win956756992 : region 956756992 973078528 := by
-  intro k p q h s
-  refine ⟨(620756992,24576),by decide +kernel,by decide,by change 620756992 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover65S14r1 k p q r
-  · exact cover65S14r2 k p q r
-  · exact cover65S14r3 k p q r s
-theorem block65 : region 445 973078528 := (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat block64 win620756992) win644756992) win668756992) win692756992) win716756992) win740756992) win764756992) win788756992) win812756992) win836756992) win860756992) win884756992) win908756992) win932756992) win956756992)
+theorem block65 : region 445 973078528 := (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat block64 Center.win620756992) Center.win628121600) Center.win635486208) Center.win642850816) Center.win650215424) Center.win657580032) Center.win664944640) Center.win672309248) Center.win679673856) Center.win687038464) Center.win694403072) Center.win701767680) Center.win709132288) Center.win716496896) Center.win723861504) Center.win731226112) Center.win738590720) Center.win745955328) Center.win753319936) Center.win760684544) Center.win768049152) Center.win775413760) Center.win782778368) Center.win790142976) Center.win797507584) Center.win804872192) Center.win812236800) Center.win819601408) Center.win826966016) Center.win834330624) Center.win841695232) Center.win849059840) Center.win856424448) Center.win863789056) Center.win871153664) Center.win878518272) Center.win885882880) Center.win893247488) Center.win900612096) Center.win907976704) Center.win915341312) Center.win922705920) Center.win930070528) Center.win937435136) Center.win944799744) Center.win952164352) Center.win959528960) Center.win966893568)
 end Micic

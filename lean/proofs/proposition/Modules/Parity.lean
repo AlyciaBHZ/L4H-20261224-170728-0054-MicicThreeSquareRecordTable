@@ -1,4 +1,4 @@
-import Narrow
+import Bits
 import Mathlib.Tactic.Ring
 namespace Micic
 

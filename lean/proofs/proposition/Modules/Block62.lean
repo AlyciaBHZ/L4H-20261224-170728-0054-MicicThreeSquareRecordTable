@@ -1,94 +1,45 @@
 import Block61
-import Strip62S0R1
-import Strip62S0R2
-import Strip62S0R3
-import Strip62S1R1
-import Strip62S1R2
-import Strip62S1R3
-import Strip62S2R1
-import Strip62S2R2
-import Strip62S2R3
-import Strip62S3R1
-import Strip62S3R2
-import Strip62S3R3
-import Strip62S4R1
-import Strip62S4R2
-import Strip62S4R3
-import Strip62S5R1
-import Strip62S5R2
-import Strip62S5R3
-import Strip62S6R1
-import Strip62S6R2
-import Strip62S6R3
-import Strip62S7R1
-import Strip62S7R2
-import Strip62S7R3
-import Strip62S8R1
-import Strip62S8R2
-import Strip62S8R3
+import R268435456
+import R273278464
+import R278121472
+import R282964480
+import R287807488
+import R292650496
+import R297493504
+import R302336512
+import R307179520
+import R312022528
+import R316865536
+import R321708544
+import R326551552
+import R331394560
+import R336237568
+import R341080576
+import R345923584
+import R350766592
+import R355609600
+import R360452608
+import R365295616
+import R370138624
+import R374981632
+import R379824640
+import R384667648
+import R389510656
+import R394353664
+import R399196672
+import R404039680
+import R408882688
+import R413725696
+import R418568704
+import R423411712
+import R428254720
+import R433097728
+import R437940736
+import R442783744
+import R447626752
+import R452469760
+import R457312768
+import R462155776
 namespace Micic
-theorem win268435456 : region 268435456 292435456 := by
-  intro k p q h s
-  refine ⟨(268435456,16384),by decide +kernel,by decide,by change 268435456 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover62S0r1 k p q r
-  · exact cover62S0r2 k p q r
-  · exact cover62S0r3 k p q r s
-theorem win292435456 : region 292435456 316435456 := by
-  intro k p q h s
-  refine ⟨(268435456,16384),by decide +kernel,by decide,by change 268435456 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover62S1r1 k p q r
-  · exact cover62S1r2 k p q r
-  · exact cover62S1r3 k p q r s
-theorem win316435456 : region 316435456 340435456 := by
-  intro k p q h s
-  refine ⟨(268435456,16384),by decide +kernel,by decide,by change 268435456 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover62S2r1 k p q r
-  · exact cover62S2r2 k p q r
-  · exact cover62S2r3 k p q r s
-theorem win340435456 : region 340435456 364435456 := by
-  intro k p q h s
-  refine ⟨(268435456,16384),by decide +kernel,by decide,by change 268435456 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover62S3r1 k p q r
-  · exact cover62S3r2 k p q r
-  · exact cover62S3r3 k p q r s
-theorem win364435456 : region 364435456 388435456 := by
-  intro k p q h s
-  refine ⟨(268435456,16384),by decide +kernel,by decide,by change 268435456 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover62S4r1 k p q r
-  · exact cover62S4r2 k p q r
-  · exact cover62S4r3 k p q r s
-theorem win388435456 : region 388435456 412435456 := by
-  intro k p q h s
-  refine ⟨(268435456,16384),by decide +kernel,by decide,by change 268435456 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover62S5r1 k p q r
-  · exact cover62S5r2 k p q r
-  · exact cover62S5r3 k p q r s
-theorem win412435456 : region 412435456 436435456 := by
-  intro k p q h s
-  refine ⟨(268435456,16384),by decide +kernel,by decide,by change 268435456 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover62S6r1 k p q r
-  · exact cover62S6r2 k p q r
-  · exact cover62S6r3 k p q r s
-theorem win436435456 : region 436435456 460435456 := by
-  intro k p q h s
-  refine ⟨(268435456,16384),by decide +kernel,by decide,by change 268435456 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover62S7r1 k p q r
-  · exact cover62S7r2 k p q r
-  · exact cover62S7r3 k p q r s
-theorem win460435456 : region 460435456 466616320 := by
-  intro k p q h s
-  refine ⟨(268435456,16384),by decide +kernel,by decide,by change 268435456 < k;omega,?_⟩
-  rcases (show k%4=1 ∨ k%4=2 ∨ k%4=3 by omega) with r|r|r
-  · exact cover62S8r1 k p q r
-  · exact cover62S8r2 k p q r
-  · exact cover62S8r3 k p q r s
-theorem block62 : region 445 466616320 := (concat (concat (concat (concat (concat (concat (concat (concat (concat block61 win268435456) win292435456) win316435456) win340435456) win364435456) win388435456) win412435456) win436435456) win460435456)
+theorem block62 : region 445 466616320 := (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat block61 Center.win268435456) Center.win273278464) Center.win278121472) Center.win282964480) Center.win287807488) Center.win292650496) Center.win297493504) Center.win302336512) Center.win307179520) Center.win312022528) Center.win316865536) Center.win321708544) Center.win326551552) Center.win331394560) Center.win336237568) Center.win341080576) Center.win345923584) Center.win350766592) Center.win355609600) Center.win360452608) Center.win365295616) Center.win370138624) Center.win374981632) Center.win379824640) Center.win384667648) Center.win389510656) Center.win394353664) Center.win399196672) Center.win404039680) Center.win408882688) Center.win413725696) Center.win418568704) Center.win423411712) Center.win428254720) Center.win433097728) Center.win437940736) Center.win442783744) Center.win447626752) Center.win452469760) Center.win457312768) Center.win462155776)
 end Micic
